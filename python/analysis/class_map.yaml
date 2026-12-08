@@ -376,8 +376,8 @@ QgsVectorWarperTask.errorMessage: src/analysis/georeferencing/qgsvectorwarper.h#
 QgsVectorWarperTask.result: src/analysis/georeferencing/qgsvectorwarper.h#L105
 QgsVectorWarperTask.run: src/analysis/georeferencing/qgsvectorwarper.h#L113
 QgsVectorWarperTask: src/analysis/georeferencing/qgsvectorwarper.h#L76
-QgsZonalStatistics.FeatureStats: src/analysis/vector/qgszonalstatistics.h#L136
-QgsZonalStatistics.calculateStatistics: src/analysis/vector/qgszonalstatistics.h#L91
-QgsZonalStatistics.displayName: src/analysis/vector/qgszonalstatistics.h#L98
-QgsZonalStatistics.shortName: src/analysis/vector/qgszonalstatistics.h#L105
+QgsZonalStatistics.FeatureStats: src/analysis/vector/qgszonalstatistics.h#L141
+QgsZonalStatistics.calculateStatistics: src/analysis/vector/qgszonalstatistics.h#L96
+QgsZonalStatistics.displayName: src/analysis/vector/qgszonalstatistics.h#L103
+QgsZonalStatistics.shortName: src/analysis/vector/qgszonalstatistics.h#L110
 QgsZonalStatistics: src/analysis/vector/qgszonalstatistics.h#L46
